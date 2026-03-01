@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <dialog class="dialog" open>
+        <h1>👥Set Up Your Team</h1>
+        <p>Enter team member names separated by commas:</p>
+        <form action="" class="dialog-add">
+            <input type="text" class="input-dialog" id="input-dialog" placeholder="e.g., John, Sarah, Mike, Emma">
+            <button type="submit" class="btn-dialog" id="btn-dialog">Create Board</button>
+        </form>
+    </dialog>
+    <h1 class="text-header">A Trello-like application</h1>
+    <div class="container">
+        <div class="container-card">
+            <div class="header">
+                <h4>📋Tasks Board</h4>
+                <h4 class="counter">0</h4>
+            </div>
+            <hr>
+            <div class="form-div">
+                <form class="form-add">
+                    <input type="text" placeholder="Add Task" class="input-add-task" id="input-add-task">
+                    <button type="submit" class="btn-add-task" id="btn-add-task">Add</button>
+                </form>
+            </div>
+            <div class="tasks-container" id="main-tasks-zone">
+                <p class="empty-msg">No tasks yet. Add tasks here!</p>
+            </div>
+
+        </div>
+        <div id="dynamicColumns" class="columns"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
